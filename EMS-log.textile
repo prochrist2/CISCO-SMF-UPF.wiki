@@ -1,0 +1,7 @@
+[bscore@SOJG-SMF01-CSEMS ~]$ cat /users/Logs/SYSLOG/SMF.log | grep "cli 30000" | more
+
+
+Nov  7 04:04:05 128.1.1.200 SOJG_SMF01_CS evlogd: [local-60sec5.306] SOJG_SMF01_CS [cli 30000 debug] [1/0/29645 <cli:1029645> cliparse.c:570] [context: local, contextID: 1
+]  [software internal system syslog] CLI command [user admin, mode [local]SOJG_SMF01_CS]:  show card table 
+Nov  7 04:04:05 128.1.1.200 SOJG_SMF01_CS evlogd: [local-60sec5.738] SOJG_SMF01_CS [cli 30000 debug] [1/0/29645 <cli:1029645> cliparse.c:570] [context: local, contextID: 1
+]  [software internal system syslog] CLI command [user admin, mode [local]SOJG_SMF01_CS]:  show task resources 
