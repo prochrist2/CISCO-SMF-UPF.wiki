@@ -1,0 +1,21 @@
+[root@DEJN_UPF11_CS_EMS05 SYSLOG]# date
+Sun Nov 21 21:31:26 KST 2021
+[root@DEJN_UPF11_CS_EMS05 SYSLOG]# cat upf05.log | grep "Nov 21 " | grep "Sess Report Rsp received with , error code 64" | wc -l
+1163
+[root@DEJN_UPF11_CS_EMS05 SYSLOG]# cat upf05.log | grep "Nov 21 " | grep "Sess Report Rsp received with , error code 64" | grep 004cef0a | wc -l
+1163
+[root@DEJN_UPF11_CS_EMS05 SYSLOG]# 
+[root@DEJN_UPF11_CS_EMS05 SYSLOG]# cat upf05.log | grep "Nov 21 " | grep "Sess Report Rsp received with , error code 64"
+Nov 21 17:57:54 128.1.2.205 DEJN_UPF11_CS05 evlogd: [local-60sec54.326] DEJN_UPF11_CS05 [sessmgr 10992 unusual] [1/0/30564 <sessmgr:2> essmgr_uplane.c:36681]
+[callid 004cef0a] [context: sae, contextID: 3]  [software internal user syslog] Clearing call : Sess Report Rsp received with , error code 64
+Nov 21 17:58:04 128.1.2.205 DEJN_UPF11_CS05 evlogd: [local-60sec4.248] DEJN_UPF11_CS05 [sessmgr 10992 unusual] [1/0/30564 <sessmgr:2> essmgr_uplane.c:36681]
+[callid 004cef0a] [context: sae, contextID: 3]  [software internal user syslog] Clearing call : Sess Report Rsp received with , error code 64
+Nov 21 17:58:14 128.1.2.205 DEJN_UPF11_CS05 evlogd: [local-60sec14
+
+
+[local]DEJN_UPF11_CS05# show subscribers callid 004cef0a
+Sunday November 21 20:25:56 KST 2021
++-----Access  (S) - pdsn-simple-ip     (M) - pdsn-mobile-ip  (H) - ha-mobile-ip
+|     Type:   (P) - ggsn-pdp-type-ppp  (h) - ha-ipsec        (N) - lns-l2tp
+|             (I) - ggsn-pdp-type-ipv4                       (G) - IPSG
+|             (V) - ggsn-pdp-type-ipv6                       (C) - cscf-
