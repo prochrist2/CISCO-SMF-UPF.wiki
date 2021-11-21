@@ -1,3 +1,5 @@
+su - core123!!!
+
 [root@DEJN_UPF11_CS_EMS05 SYSLOG]# date
 Sun Nov 21 21:31:26 KST 2021
 [root@DEJN_UPF11_CS_EMS05 SYSLOG]# cat upf05.log | grep "Nov 21 " | grep "Sess Report Rsp received with , error code 64" | wc -l
