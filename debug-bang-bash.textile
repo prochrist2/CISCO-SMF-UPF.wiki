@@ -1,0 +1,26 @@
+[srp]TEST_UPF00_CS01# cli test-commands password boxer
+Saturday October 22 10:30:58 KST 2022
+Warning: Test commands enables internal testing and debugging commands
+         USE OF THIS MODE MAY CAUSE SIGNIFICANT SERVICE INTERRUPTION
+[srp]TEST_UPF00_CS01# 
+[srp]TEST_UPF00_CS01# 
+[srp]TEST_UPF00_CS01# debug bash ban
+Unknown command - "bash", unrecognized keyword
+[srp]TEST_UPF00_CS01# debug bash bang
+Saturday October 22 10:31:03 KST 2022
+Unknown command - "bash", unrecognized keyword
+[srp]TEST_UPF00_CS01# de
+debug     default   delete    
+[srp]TEST_UPF00_CS01# debug bang ba
+<A string> of size 1 to 1024  
+[srp]TEST_UPF00_CS01# debug bang bash
+Saturday October 22 10:31:09 KST 2022
+bash-2.05b# 
+bash-2.05b# 
+bash-2.05b# cd /sftp
+bash-2.05b# ls -ltr
+total 188036
+-rw-rw-r--    1 root     root     192527360 Oct 22 10:12 qvpc-si-21.25.10.bin
+drwxrwxr-x    2 root     root          4096 Oct 22 10:20 yang
+-rw-rw-r--    1 root     root         14578 Oct 22 10:23 cfg1.cfg
+bash-2.05b# vi cfg1.cfg
